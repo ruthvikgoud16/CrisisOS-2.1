@@ -1,11 +1,16 @@
-<div align="center">
+# CrisisOS - Disaster Management System
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+CrisisOS is a tactical, high-resilience disaster management platform designed for high-stress, low-visibility, and limited-connectivity environments. Built for the India/APAC region to assist citizens and first responders during critical emergencies.
 
-  <h1>Built with AI Studio</h2>
+## Key Features
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **Tactical UI:** Optimized for low battery and high readability using a high-contrast black and amber palette.
+- **Offline-First Resilience:** Built with P2P signaling foundations and offline data caching for reliable operation in patchy network zones.
+- **Real-Time Command:** Centralized dashboard for responders to manage incidents and dispatch help.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Tech Stack
+- **Frontend:** React, Tailwind CSS, Motion
+- **Backend:** Firebase (Firestore, Auth, Functions)
 
-</div>
+---
+*Developed for resilience in critical situations.*

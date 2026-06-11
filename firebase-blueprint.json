@@ -1,0 +1,20 @@
+{
+  "entities": {
+    "Incident": {
+      "title": "Incident",
+      "description": "An emergency incident report",
+      "type": "object",
+      "properties": {
+        "text": { "type": "string" },
+        "dispatched": { "type": "boolean" }
+      },
+      "required": ["text", "dispatched"]
+    }
+  },
+  "firestore": {
+    "incidents/{incidentId}": {
+      "schema": { "$ref": "#/entities/Incident" },
+      "description": "Collection of emergency incidents"
+    }
+  }
+}
